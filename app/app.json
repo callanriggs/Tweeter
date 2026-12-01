@@ -42,7 +42,8 @@
           "microphonePermission": "SF Bird Call Classifier needs your microphone to record bird calls for identification."
         }
       ],
-      "expo-sqlite"
+      "expo-sqlite",
+      "expo-asset"
     ],
     "experiments": {
       "typedRoutes": true,
