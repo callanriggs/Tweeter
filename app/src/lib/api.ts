@@ -1,3 +1,5 @@
+import { File } from 'expo-file-system';
+
 import type { SpeciesMetadata } from '@/lib/db';
 
 export interface PredictionAlternative {
@@ -85,17 +87,13 @@ export async function fetchSpeciesMetadata(backendUrl: string): Promise<SpeciesM
 }
 
 export async function predictBirdCall(backendUrl: string, audioUri: string): Promise<PredictResponse> {
-  const filename = audioUri.split('/').pop() ?? 'recording.m4a';
-  const extension = filename.split('.').pop()?.toLowerCase() ?? 'm4a';
-  const mimeByExt: Record<string, string> = { m4a: 'audio/m4a', mp4: 'audio/mp4', wav: 'audio/wav', caf: 'audio/x-caf' };
+  // expo's fetch polyfill only accepts a real Blob-like part (something with .bytes()) --
+  // the classic React Native {uri, name, type} shim throws "Unsupported FormDataPart
+  // implementation". expo-file-system's File implements that interface.
+  const file = new File(audioUri);
 
   const formData = new FormData();
-  // React Native's fetch/FormData accepts this shape for file uploads (not a real Blob).
-  formData.append('file', {
-    uri: audioUri,
-    name: filename,
-    type: mimeByExt[extension] ?? 'audio/m4a',
-  } as unknown as Blob);
+  formData.append('file', file);
 
   const res = await checkedFetch(`${backendUrl}/predict`, {
     method: 'POST',
