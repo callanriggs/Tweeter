@@ -1,0 +1,268 @@
+{
+  "American Crow": {
+    "scientific_name": "Corvus brachyrhynchos",
+    "bio": "The American crow is a large passerine bird species of the family Corvidae. It is a common bird found throughout much of North America, only absent from the tundra biome.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Corvus-brachyrhynchos-001.jpg/330px-Corvus-brachyrhynchos-001.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/American_crow",
+    "rarity": "Common"
+  },
+  "American Kestrel": {
+    "scientific_name": "Falco sparverius",
+    "bio": "The American kestrel is the smallest and most common falcon in the Americas. Though it has been called the American \"sparrow hawk\", this now obsolete vernacular name is a misnomer; the American kestrel is a true falcon, while neither the Eurasian sparrowhawk nor the other species called sparrowhawks are in the family...",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/American_Kestrel_%2853468230687%29.jpg/330px-American_Kestrel_%2853468230687%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/American_kestrel",
+    "rarity": "Rare"
+  },
+  "American Robin": {
+    "scientific_name": "Turdus migratorius",
+    "bio": "The American robin is a migratory bird of the true thrush genus and Turdidae, the wider thrush family. It is named after the European robin because of its reddish-orange breast, though the two species are not closely related, with the European robin belonging to the Old World flycatcher family.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/American_robin_%2871307%29.jpg/330px-American_robin_%2871307%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/American_robin",
+    "rarity": "Common"
+  },
+  "Anna's Hummingbird": {
+    "scientific_name": "Calypte anna",
+    "bio": "Anna's hummingbird is a North American species of hummingbird named after Anna Masséna, Duchess of Rivoli.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg/330px-Anna%27s_hummingbird_%28Calypte_anna%29_male_in_flight_Campbell_River.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Anna's_hummingbird",
+    "rarity": "Common"
+  },
+  "Bewick's Wren": {
+    "scientific_name": "Thryomanes bewickii",
+    "bio": "Bewick's wren is a wren native to North America. It is the only species placed in the genus Thryomanes.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Bewicks_Wren.jpg/330px-Bewicks_Wren.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Bewick's_wren",
+    "rarity": "Uncommon"
+  },
+  "Black Phoebe": {
+    "scientific_name": "Sayornis nigricans",
+    "bio": "The black phoebe is a passerine bird in the tyrant-flycatcher family. It breeds from southwest Oregon and California south through Central and South America.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/Black_phoebe_%28Sayornis_nigricans_aquaticus%29_Palopo.jpg/330px-Black_phoebe_%28Sayornis_nigricans_aquaticus%29_Palopo.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Black_phoebe",
+    "rarity": "Uncommon"
+  },
+  "Brewer's Blackbird": {
+    "scientific_name": "Euphagus cyanocephalus",
+    "bio": "Brewer's blackbird is a medium-sized New World blackbird. It is named after the ornithologist Thomas Mayo Brewer.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Brewers_Blackbird_Esquimalt_Lagoon.jpg/330px-Brewers_Blackbird_Esquimalt_Lagoon.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Brewer's_blackbird",
+    "rarity": "Uncommon"
+  },
+  "Bushtit": {
+    "scientific_name": "Psaltriparus minimus",
+    "bio": "The bushtits or long-tailed tits are small passerine birds from the family Aegithalidae, containing 13 species in three genera, all but one of which (Psaltriparus) are found in Eurasia. Bushtits are active birds with long tails compared to their size, moving almost constantly while they forage for insects in shrubs...",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/df/Aegithalos_caudatus_side-on.jpg/330px-Aegithalos_caudatus_side-on.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Aegithalidae",
+    "rarity": "Common"
+  },
+  "California Quail": {
+    "scientific_name": "Callipepla californica",
+    "bio": "The California quail, also known as the California valley quail or Valley quail, is a small ground-dwelling bird in the New World quail family, inhabiting western North America. It is the state bird of California.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/California_quail_%28Callipepla_californica%29_male_Tricao.jpg/330px-California_quail_%28Callipepla_californica%29_male_Tricao.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/California_quail",
+    "rarity": "Uncommon"
+  },
+  "California Towhee": {
+    "scientific_name": "Melozone crissalis",
+    "bio": "The California towhee is a bird of the family Passerellidae, native to the coastal regions of western Oregon and California in the United States and Baja California and Baja California Sur in Mexico.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Melozone_crissalis_103257560.jpg/330px-Melozone_crissalis_103257560.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/California_towhee",
+    "rarity": "Common"
+  },
+  "Canada Goose": {
+    "scientific_name": "Branta canadensis",
+    "bio": "The Canada goose is a large species of goose with a black head and neck, white cheeks, white under its chin, and a brown body. It is native to the Arctic and temperate regions of North America, and it is occasionally found during migration across the Atlantic in northern Europe.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Canada_goose_on_Seedskadee_NWR_%2827826185489%29.jpg/330px-Canada_goose_on_Seedskadee_NWR_%2827826185489%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Canada_goose",
+    "rarity": "Uncommon"
+  },
+  "Cherry-headed Conure": {
+    "scientific_name": "Psittacara erythrogenys",
+    "bio": "The red-masked parakeet is a medium-sized parrot from Ecuador and Peru. It is popular as a pet and are better known in aviculture as the cherry-headed conure or the red-headed conure.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Red-masked_Parakeet-Aratinga_erythrogenys_in_a_tree.jpg/330px-Red-masked_Parakeet-Aratinga_erythrogenys_in_a_tree.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Red-masked_parakeet",
+    "rarity": "Legendary"
+  },
+  "Chestnut-backed Chickadee": {
+    "scientific_name": "Poecile rufescens",
+    "bio": "The chestnut-backed chickadee is a small passerine bird in the tit family, native to western North America.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Chestnut-backed_Chickadee_2154ab_%28cropped%29.jpg/330px-Chestnut-backed_Chickadee_2154ab_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Chestnut-backed_chickadee",
+    "rarity": "Uncommon"
+  },
+  "Common Raven": {
+    "scientific_name": "Corvus corax",
+    "bio": "The common raven or northern raven is a large all-black passerine bird. It is the most widely distributed of all corvids, found across the Northern Hemisphere.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg/330px-Corvus_corax_clarionensis%2C_Point_Reyes_National_Seashore.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Common_raven",
+    "rarity": "Uncommon"
+  },
+  "Cooper's Hawk": {
+    "scientific_name": "Accipiter cooperii",
+    "bio": "Cooper's hawk is a medium-sized hawk native to the North American continent and found from southern Canada to Mexico. This species was formerly placed in the genus Accipiter.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Accipiter_cooperii_m_Sam_Smith_Toronto3.jpg/330px-Accipiter_cooperii_m_Sam_Smith_Toronto3.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Cooper's_hawk",
+    "rarity": "Rare"
+  },
+  "Dark-eyed Junco": {
+    "scientific_name": "Junco hyemalis",
+    "bio": "The dark-eyed junco is a species of junco, a group of small, grayish New World sparrows. The species is common across much of temperate North America and in summer it ranges far into the Arctic.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Junco_hyemalis_hyemalis_CT1_%28cropped%29.jpg/330px-Junco_hyemalis_hyemalis_CT1_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Dark-eyed_junco",
+    "rarity": "Common"
+  },
+  "European Starling": {
+    "scientific_name": "Sturnus vulgaris",
+    "bio": "The common starling, also known simply as the starling in Great Britain and Ireland, and as the European starling in North America, is a medium-sized passerine bird in the starling family, Sturnidae. It is about 20 cm (8 in) long and has glossy black plumage with a metallic sheen, which is speckled with white at some...",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Common_starling_%28Sturnus_vulgaris%29_breeding_male_Marken.jpg/330px-Common_starling_%28Sturnus_vulgaris%29_breeding_male_Marken.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Common_starling",
+    "rarity": "Common"
+  },
+  "Golden-crowned Sparrow": {
+    "scientific_name": "Zonotrichia atricapilla",
+    "bio": "The golden-crowned sparrow is a large New World sparrow found in the western part of North America.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Zonotrichia_atricapilla_-British_Columbia%2C_Canada-8.jpg/330px-Zonotrichia_atricapilla_-British_Columbia%2C_Canada-8.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Golden-crowned_sparrow",
+    "rarity": "Uncommon"
+  },
+  "Great Blue Heron": {
+    "scientific_name": "Ardea herodias",
+    "bio": "The great blue heron is a large wading bird in the heron family (Ardeidae), common near shores of open water and wetlands over most of North and Central America, as well as Northwestern South America, the Caribbean, and the Galápagos Islands. It is occasionally found in the Azores and is a rare vagrant to Europe.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/GreatBlueHeronInARiver.jpg/330px-GreatBlueHeronInARiver.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Great_blue_heron",
+    "rarity": "Rare"
+  },
+  "Great Horned Owl": {
+    "scientific_name": "Bubo virginianus",
+    "bio": "The great horned owl, also known as the tiger owl or the hoot owl, is a large owl native to the Americas. It is an extremely adaptable bird with a vast range and is the most widely distributed true owl in the Americas.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Bubo_virginianus_06.jpg/330px-Bubo_virginianus_06.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Great_horned_owl",
+    "rarity": "Epic"
+  },
+  "House Finch": {
+    "scientific_name": "Haemorhous mexicanus",
+    "bio": "The house finch is a North American bird in the finch family. It is native to Mexico and southwestern United States, but has since been introduced to the eastern part of North America and Hawaiʻi; it is now found year-round in almost all parts of the United States and most of Mexico, with breeding grounds well into...",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/House_finch_%2833688%292.jpg/330px-House_finch_%2833688%292.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/House_finch",
+    "rarity": "Common"
+  },
+  "Lesser Goldfinch": {
+    "scientific_name": "Spinus psaltria",
+    "bio": "The lesser goldfinch is a small finch in the genus Spinus native to the Americas.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Lesser_Goldfinch_%28_Eastern_race%29_Kerr_WMA_Kerrville_TX_2018-05-06_12-11-15-2_%2842881554344%29.jpg/330px-Lesser_Goldfinch_%28_Eastern_race%29_Kerr_WMA_Kerrville_TX_2018-05-06_12-11-15-2_%2842881554344%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Lesser_goldfinch",
+    "rarity": "Uncommon"
+  },
+  "Mallard": {
+    "scientific_name": "Anas platyrhynchos",
+    "bio": "The mallard or wild duck is a dabbling duck that breeds throughout the temperate and subtropical Americas, Eurasia, and North Africa. It has been introduced to New Zealand, Australia, Peru, Brazil, Uruguay, Argentina, Chile, Colombia, the Falkland Islands, and South Africa.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Anas_platyrhynchos_male_female_quadrat.jpg/330px-Anas_platyrhynchos_male_female_quadrat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Mallard",
+    "rarity": "Uncommon"
+  },
+  "Mourning Dove": {
+    "scientific_name": "Zenaida macroura",
+    "bio": "The mourning dove is a member of the dove family, Columbidae. The bird is also known as the American mourning dove, the rain dove, and colloquially as the turtle dove, and it was once known as the Carolina pigeon and Carolina turtledove.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Av_Mourning_Dove_JG.jpg/330px-Av_Mourning_Dove_JG.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Mourning_dove",
+    "rarity": "Common"
+  },
+  "Northern Mockingbird": {
+    "scientific_name": "Mimus polyglottos",
+    "bio": "The northern mockingbird is a mockingbird commonly found in North America, of the family Mimidae. The species is also found in some parts of the Caribbean, as well as on the Hawaiian Islands.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Mockingbird_in_Bay_Ridge_%2885082%29.jpg/330px-Mockingbird_in_Bay_Ridge_%2885082%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Northern_mockingbird",
+    "rarity": "Uncommon"
+  },
+  "Osprey": {
+    "scientific_name": "Pandion haliaetus",
+    "bio": "The osprey, historically known as sea hawk, river hawk, and fish hawk, is a diurnal, fish-eating bird of prey with a cosmopolitan range. It is a large raptor, reaching more than 60 cm (24 in) in length and a wingspan of 180 cm (71 in).",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Osprey_Perched_Snag_Heislerville.jpg/330px-Osprey_Perched_Snag_Heislerville.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Osprey",
+    "rarity": "Epic"
+  },
+  "Pied-billed Grebe": {
+    "scientific_name": "Podilymbus podiceps",
+    "bio": "The pied-billed grebe is a species of the grebe family of water birds primarily found in ponds throughout the Americas.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/42/Pied-billed_Grebe_0561.jpg/330px-Pied-billed_Grebe_0561.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Pied-billed_grebe",
+    "rarity": "Rare"
+  },
+  "Red-shouldered Hawk": {
+    "scientific_name": "Buteo lineatus",
+    "bio": "The red-shouldered hawk is a medium-sized buteo. Its breeding range spans eastern North America, along the coast of California and northern to northeastern-central Mexico.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/62/Red-shouldered_Hawk_%28Buteo_lineatus%29_-_Blue_Cypress_Lake%2C_Florida.jpg/330px-Red-shouldered_Hawk_%28Buteo_lineatus%29_-_Blue_Cypress_Lake%2C_Florida.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Red-shouldered_hawk",
+    "rarity": "Rare"
+  },
+  "Red-tailed Hawk": {
+    "scientific_name": "Buteo jamaicensis",
+    "bio": "The red-tailed hawk is a bird of prey and one of the most common hawks in North America. In the United States, it is one of three species colloquially known as the \"chickenhawk\".",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/Red-tailed_Hawk_%2845812546121%29.jpg/330px-Red-tailed_Hawk_%2845812546121%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Red-tailed_hawk",
+    "rarity": "Rare"
+  },
+  "Rock Pigeon": {
+    "scientific_name": "Columba livia",
+    "bio": "The rock dove, also known as the common pigeon or rock pigeon, is a member of the bird family Columbidae. In common usage, it is often simply referred to as the \"pigeon\", although the rock dove is the wild form of the bird; the pigeons familiar to most people are the domesticated forms of the wild rock dove.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/10/Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg/330px-Columba_livia_%28Rock_Dove%2C_wild%29%2C_Duncansby_Head%2C_Caithness%2C_Scotland_1.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Rock_dove",
+    "rarity": "Common"
+  },
+  "Snowy Egret": {
+    "scientific_name": "Egretta thula",
+    "bio": "The snowy egret is a small white heron. The genus name comes from Provençal French for the little egret, aigrette, which is a diminutive of aigron, 'heron'.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Snowy_Egret_%28Egretta_thula%29_Edwin_B_Forsythe_NWR%2C_Galloway%2C_NJ%2C_USA.jpg/330px-Snowy_Egret_%28Egretta_thula%29_Edwin_B_Forsythe_NWR%2C_Galloway%2C_NJ%2C_USA.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Snowy_egret",
+    "rarity": "Rare"
+  },
+  "Song Sparrow": {
+    "scientific_name": "Melospiza melodia",
+    "bio": "The song sparrow is a medium-sized New World sparrow. Among the native sparrows in North America, it is easily one of the most abundant, variable, and adaptable species.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/Song_sparrow_in_Prospect_Park_%2893031%29.jpg/330px-Song_sparrow_in_Prospect_Park_%2893031%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Song_sparrow",
+    "rarity": "Common"
+  },
+  "Spotted Towhee": {
+    "scientific_name": "Pipilo maculatus",
+    "bio": "The spotted towhee is a large New World sparrow. The taxonomy of the towhees has been debated in recent decades, and until 1995 this bird and the eastern towhee were considered a single species, then named rufous-sided towhee.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Spotted_Towhee_%2832684403303%29.jpg/330px-Spotted_Towhee_%2832684403303%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Spotted_towhee",
+    "rarity": "Uncommon"
+  },
+  "Stellar's Jay": {
+    "scientific_name": "Cyanocitta stelleri",
+    "bio": "Steller's jay is a bird native to western North America and the mountains of Central America, closely related to the blue jay found in eastern North America. It is the only crested jay west of the Rocky Mountains.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cf/Steller%27s_Jay_flagstaff_arizona.jpg/330px-Steller%27s_Jay_flagstaff_arizona.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Steller's_jay",
+    "rarity": "Uncommon"
+  },
+  "Western Gull": {
+    "scientific_name": "Larus occidentalis",
+    "bio": "The western gull is a large white-headed gull that lives on the west coast of North America and the Pacific Ocean. The western gull ranges from British Columbia, Canada, to Baja California, Mexico.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Larus_occidentalis_%28Western_Gull%29%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg/330px-Larus_occidentalis_%28Western_Gull%29%2C_Point_Lobos%2C_CA%2C_US_-_May_2013.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Western_gull",
+    "rarity": "Uncommon"
+  },
+  "White-crowned Sparrow": {
+    "scientific_name": "Zonotrichia leucophrys",
+    "bio": "The white-crowned sparrow is a species of passerine bird native to North America. A medium-sized member of the New World sparrow family, this species is marked by a grey face and black and white streaking on the upper head.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/White-crowned-Sparrow.jpg/330px-White-crowned-Sparrow.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/White-crowned_sparrow",
+    "rarity": "Common"
+  },
+  "Wrentit": {
+    "scientific_name": "Chamaea fasciata",
+    "bio": "The wrentit is a small bird that lives in chaparral, oak woodlands, and bushland on the western coast of North America, from Oregon south through California to northern Baja California. It is the only species in the genus Chamaea.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Wrentit_-_Sobrante_Ridge_Regional_Preserve%2C_California.jpg/330px-Wrentit_-_Sobrante_Ridge_Regional_Preserve%2C_California.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Wrentit",
+    "rarity": "Rare"
+  },
+  "Yellow-rumped Warbler": {
+    "scientific_name": "Setophaga coronata",
+    "bio": "The yellow-rumped warbler is a North American bird species that can be commonly observed all across the continent. Its extensive range connects both the Pacific and Atlantic coasts of the U.S.",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/Yellow-rumped_warbler_singing_%2841612%29_%28cropped%29.jpg/330px-Yellow-rumped_warbler_singing_%2841612%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+    "image_attribution": "Wikipedia: https://en.wikipedia.org/wiki/Yellow-rumped_warbler",
+    "rarity": "Common"
+  }
+}

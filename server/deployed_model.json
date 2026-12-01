@@ -1,0 +1,4 @@
+{
+  "run_name": "expanded38_cleaned",
+  "notes": "38-species model, outlier recordings removed, 89.8% test accuracy. To deploy a newly retrained model: change run_name to the new --run-name used in training, then restart the server. Nothing else needs to change -- the species list is always served fresh from the checkpoint via GET /species."
+}

@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.xc_api_key
+data/raw_audio/
+data/raw_audio_expansion/
+data/processed/
+data/xc_supplement/
+models/pretrained/
+checkpoints/
+results/*.log

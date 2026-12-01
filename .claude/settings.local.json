@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python *)",
+      "Bash(grep -vE \"it/s\\\\]|it\\\\]$\")",
+      "WebSearch",
+      "WebFetch(domain:xeno-canto.org)",
+      "WebFetch(domain:joesiu.github.io)"
+    ]
+  }
+}
