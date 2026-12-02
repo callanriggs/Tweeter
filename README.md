@@ -8,8 +8,11 @@ Built end-to-end: audio data collection → model training → a FastAPI inferen
 a native iOS app (Expo / React Native).
 
 ## Demo
+### Classification
+<img src="docs/tweeter-1-identity.gif" width="360" alt="Recording a bird call and getting a species match in the app">
 
-<img src="docs/demo.gif" width="360" alt="Recording a bird call and getting a species match in the app">
+### The Gallery
+<img src="docs/tweeter-2-gallery.gif" width="360" alt="Gallery of discovered species">
 
 ## Highlights
 
