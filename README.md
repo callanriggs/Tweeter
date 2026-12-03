@@ -105,3 +105,7 @@ Large/generated artifacts are intentionally excluded via `.gitignore`:
 **ML**: PyTorch, torchaudio, torchlibrosa, scikit-learn, librosa
 **Backend**: FastAPI, uvicorn
 **App**: Expo / React Native, expo-router, expo-sqlite, expo-audio, Reanimated
+
+## License
+
+The code is released under the [MIT License](LICENSE). Bird recordings from Xeno-canto keep the Creative Commons license each recordist chose; they are not covered by this license.
