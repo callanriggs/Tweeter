@@ -8,11 +8,19 @@ Built end-to-end: audio data collection → model training → a FastAPI inferen
 a native iOS app (Expo / React Native).
 
 ## Demo
-### Classification
-<img src="docs/tweeter-1-identify.gif" width="360" alt="Recording a bird call and getting a species match in the app">
 
-### The Gallery
-<img src="docs/tweeter-2-gallery.gif" width="360" alt="Gallery of discovered species">
+<table align="center">
+  <tr>
+    <td align="center" valign="top" width="50%">
+      <img src="docs/tweeter-1-identify.gif" width="300" alt="Recording a bird call in the app and getting a species match with a confidence score"><br>
+      <sub><b>Identify.</b> Tap Listen, record the call, and get a species match with a confidence score, alternative guesses and a breakdown of the call.</sub>
+    </td>
+    <td align="center" valign="top" width="50%">
+      <img src="docs/tweeter-2-gallery.gif" width="300" alt="The species gallery: found birds shown with photos, the rest as question marks, grouped by rarity"><br>
+      <sub><b>Collect.</b> Every species you identify fills in a rarity-tiered gallery: 38 to find, from common to rare.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Highlights
 
